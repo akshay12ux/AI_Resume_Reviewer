@@ -1,0 +1,132 @@
+AI Resume Reviewer
+
+Internship Task ID: AI-SS-004
+Student Code: DAS018056
+Domain: Student Support & Internship Management NLP
+
+Project Overview
+
+AI Resume Reviewer is a Python-based resume analysis application designed to evaluate resume content and provide useful suggestions for improvement.
+
+The system processes resume text, identifies technical and soft skills, analyzes education and experience details, and generates a rule-based resume score with feedback.
+
+Objectives
+
+- Automate basic resume text analysis.
+- Extract relevant technical and soft skills.
+- Identify education and experience information.
+- Calculate a resume quality score.
+- Provide improvement suggestions.
+- Match resume keywords against job requirements.
+
+Features
+
+1. Resume Text Processing
+
+- Converts text into lowercase.
+- Removes unnecessary characters.
+- Tokenizes and preprocesses text.
+- Identifies important resume sections.
+
+2. Skill Extraction
+
+- Detects programming languages.
+- Identifies web development skills.
+- Extracts database and cloud skills.
+- Identifies selected soft skills.
+
+3. Experience Analysis
+
+- Identifies experience-related information.
+- Extracts experience duration when available.
+- Recognizes relevant experience keywords.
+
+4. Education Analysis
+
+- Identifies educational qualifications.
+- Detects education-related keywords.
+
+5. Resume Scoring
+
+- Skills score: 40 points
+- Experience score: 25 points
+- Education score: 20 points
+- Content score: 15 points
+
+Maximum score: 100 points.
+
+6. ATS Keyword Matching
+
+- Compares resume keywords with job requirements.
+- Identifies matched keywords.
+- Lists missing keywords.
+- Calculates keyword match percentage.
+
+7. Feedback Generation
+
+- Provides suggestions to improve resume content.
+- Recommends adding missing sections.
+- Suggests improvements to projects and skills.
+
+Technologies Used
+
+- Python
+- NLTK
+- Pandas
+- Scikit-learn
+- Regular Expressions
+- Google Colab
+
+Project Structure
+
+AI_Resume_Reviewer/
+│
+├── screenshots/
+├── sample_resumes/
+├── generated_results/
+├── reports/
+├── AI_Resume_Reviewer_AI_SS_004.ipynb
+├── README.md
+├── requirements.txt
+└── .gitignore
+
+Installation
+
+Clone the repository:
+
+git clone https://github.com/YOUR_USERNAME/AI_Resume_Reviewer.git
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+Open the notebook in Google Colab or Jupyter Notebook.
+
+Workflow
+
+1. Provide sample resume text.
+2. Preprocess the resume.
+3. Extract skills.
+4. Analyze experience and education.
+5. Calculate the resume score.
+6. Match keywords with job requirements.
+7. Generate improvement feedback.
+
+Future Enhancements
+
+- PDF resume upload and extraction.
+- Flask-based web interface.
+- Interactive resume analysis dashboard.
+- Improved skill recognition using NLP models.
+- Exportable PDF analysis reports.
+
+Disclaimer
+
+This project uses rule-based analysis and keyword matching. Its score is an educational estimate, not a hiring prediction or guarantee of ATS compatibility.
+
+Author
+
+Student Code: DAS018056
+College: SRM TRP Engineering College
+Project: AI Resume Reviewer
+Internship Task: AI-SS-004
